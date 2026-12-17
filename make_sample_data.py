@@ -226,8 +226,8 @@ def main():
     print(f"  Pattern frequencies: "
           f"{np.bincount(assignments, minlength=len(patterns)).tolist()}")
     print(f"  Written: {args.output}")
-    print("\nThe file can now be used with train_som_full_ssim.py and the "
-          "multiseed scripts. See TUTORIAL.md for a worked example.")
+    print("\nThe file can now be used with som_epoch_runs.py. "
+          "See README.md (Quick test) for a worked example.")
 
 
 if __name__ == "__main__":

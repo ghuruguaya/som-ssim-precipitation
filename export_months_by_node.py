@@ -28,7 +28,7 @@ import xarray as xr
 
 # ============================== CONFIGURATION ==============================
 
-DEFAULT_NETCDF = "anomalias_normalizadas_minmax_1981_2024_por_anio.nc"
+DEFAULT_NETCDF = "chirps_normalized.nc"
 
 MONTHS = [10, 11, 12, 1, 2, 3]
 

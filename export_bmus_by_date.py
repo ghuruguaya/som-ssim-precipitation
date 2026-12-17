@@ -3,7 +3,7 @@
 """
 Export the BMU assignment of every month, with its date, to CSV.
 
-Reads the BMU array produced by train_som_full_ssim.py and pairs each entry
+Reads the BMU array produced by som_epoch_runs.py and pairs each entry
 with the corresponding date taken from the NetCDF used for training. The
 resulting table is the input of the figure scripts (fig02, fig04_05_06 and
 fig07) and of the ENSO analysis.
